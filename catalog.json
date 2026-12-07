@@ -1248,6 +1248,30 @@
       "model_ready": false,
       "canonical_database_imported": false,
       "index_path": "bundles/2026-12-04/47385916748-65b4f8353089786b/index.json"
+    },
+    {
+      "schema_version": "1.0",
+      "kind": "verified_public_quote_transport",
+      "base_trade_date": "2026-12-07",
+      "github_run_id": "47930109108",
+      "github_commit": "dfdbb9736bc53c33d8c9a906059f5e1d831a0f6c",
+      "archive_sha256": "d676d99994fbf504eb6808c687e900823501114efb2061a1caf979238d461024",
+      "archive_bytes": 3368483,
+      "collector_sha256": "afc2d1cac512031fc3a2e5ba5739848b9da612e717d92b6d2cc8c67d8bc3d85f",
+      "original_finished_at": "2026-12-08T06:08:21.919084+08:00",
+      "published_at": "2026-12-07T22:08:42.896169+00:00",
+      "raw_replay_verified": true,
+      "securities": 5582,
+      "quotes": 5578,
+      "quote_exchange_counts": {
+        "SH": 2317,
+        "SZ": 2904,
+        "BJ": 357
+      },
+      "data_status": "DATA NOT READY",
+      "model_ready": false,
+      "canonical_database_imported": false,
+      "index_path": "bundles/2026-12-07/47930109108-d676d99994fbf504/index.json"
     }
   ]
 }
