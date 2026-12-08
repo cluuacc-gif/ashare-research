@@ -709,6 +709,16 @@
       "index_path": "admission/47948701360-1c28d0bb7e882f74/index.json",
       "raw_replay_verified": false,
       "formal_data_ready": false
+    },
+    {
+      "base_trade_date": "2026-10-28",
+      "generated_at": "2026-12-08T20:56:55.917854+08:00",
+      "github_run_id": "48062697278",
+      "archive_sha256": "3fa6c9c04a8f1aaa1a928990d05bffad7220cb0c5209638965b3b45839762f6d",
+      "archive_bytes": 5919152,
+      "index_path": "admission/48062697278-3fa6c9c04a8f1aaa/index.json",
+      "raw_replay_verified": false,
+      "formal_data_ready": false
     }
   ]
 }

@@ -1,0 +1,72 @@
+{
+  "base_trade_date": "2026-10-28",
+  "generated_at": "2026-12-08T20:56:55.917854+08:00",
+  "github_run_id": "48062697278",
+  "archive_sha256": "3fa6c9c04a8f1aaa1a928990d05bffad7220cb0c5209638965b3b45839762f6d",
+  "archive_bytes": 5919152,
+  "index_path": "admission/48062697278-3fa6c9c04a8f1aaa/index.json",
+  "raw_replay_verified": false,
+  "formal_data_ready": false,
+  "files": [
+    {
+      "path": "admission/48062697278-3fa6c9c04a8f1aaa/0000.b64",
+      "bytes": 524288,
+      "sha256": "492a6a2948bca90b2c6fb77a67004338c8d1f95b1c655dcf22cc3973bfacec96"
+    },
+    {
+      "path": "admission/48062697278-3fa6c9c04a8f1aaa/0001.b64",
+      "bytes": 524288,
+      "sha256": "7690c18b96bbb0a1e453716a8303b72642babee52c86d95145e2835fda1e6eaf"
+    },
+    {
+      "path": "admission/48062697278-3fa6c9c04a8f1aaa/0002.b64",
+      "bytes": 524288,
+      "sha256": "21a1e0fc877eed1f9b2a518035c1a13f2746e48cc25ca553bfa471c7d0cc0148"
+    },
+    {
+      "path": "admission/48062697278-3fa6c9c04a8f1aaa/0003.b64",
+      "bytes": 524288,
+      "sha256": "54c2e036e0c2f4072747513ce1cd7e94146c759b3f78c608c5d2ca5193365a92"
+    },
+    {
+      "path": "admission/48062697278-3fa6c9c04a8f1aaa/0004.b64",
+      "bytes": 524288,
+      "sha256": "1671dc26983e80cfa1645b9a33fa9efd81757e6c9920d9fe151a7437b0bc6e65"
+    },
+    {
+      "path": "admission/48062697278-3fa6c9c04a8f1aaa/0005.b64",
+      "bytes": 524288,
+      "sha256": "aa3d90de85c2308389c920ad72c11e5b10d5805c5e1f7de553341242372a45c8"
+    },
+    {
+      "path": "admission/48062697278-3fa6c9c04a8f1aaa/0006.b64",
+      "bytes": 524288,
+      "sha256": "17fdea4af4e68cf829ef8d5b854f5ed00a6707802053afb67c283ae23193b6a6"
+    },
+    {
+      "path": "admission/48062697278-3fa6c9c04a8f1aaa/0007.b64",
+      "bytes": 524288,
+      "sha256": "9cd178555c7e2d81459a1b7d61488798b4aceb1d324ba563be1e3980b50a1c53"
+    },
+    {
+      "path": "admission/48062697278-3fa6c9c04a8f1aaa/0008.b64",
+      "bytes": 524288,
+      "sha256": "b9c128b76ef9d06aea1220324b937abcf356d101bc9f80e718d791ef52b9a4a9"
+    },
+    {
+      "path": "admission/48062697278-3fa6c9c04a8f1aaa/0009.b64",
+      "bytes": 524288,
+      "sha256": "381e87ddf43ac25874b1346e0273f202c43c7b201d32ddda33d742c4b5effec1"
+    },
+    {
+      "path": "admission/48062697278-3fa6c9c04a8f1aaa/0010.b64",
+      "bytes": 524288,
+      "sha256": "e804423a9e0aa6f69b50315d9703bea1a92b4530a95f68b2984e5f328676b424"
+    },
+    {
+      "path": "admission/48062697278-3fa6c9c04a8f1aaa/0011.b64",
+      "bytes": 151984,
+      "sha256": "bd1cc311a89d0c101a77f2e404208b3944c71405e29d38c75ab1b4852dab2a1c"
+    }
+  ]
+}
