@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "kind": "verified_public_quote_transport",
+  "base_trade_date": "2026-12-09",
+  "github_run_id": "48432574303",
+  "github_commit": "dfdbb9736bc53c33d8c9a906059f5e1d831a0f6c",
+  "archive_sha256": "c9c87351e64bff41a7a99c26ca48b28c7e470ace9c6216ac8ef09f378b211e40",
+  "archive_bytes": 3425566,
+  "collector_sha256": "afc2d1cac512031fc3a2e5ba5739848b9da612e717d92b6d2cc8c67d8bc3d85f",
+  "original_finished_at": "2026-12-10T07:43:01.197964+08:00",
+  "published_at": "2026-12-09T23:43:35.610802+00:00",
+  "raw_replay_verified": true,
+  "securities": 5583,
+  "quotes": 5580,
+  "quote_exchange_counts": {
+    "SH": 2317,
+    "SZ": 2905,
+    "BJ": 358
+  },
+  "data_status": "DATA NOT READY",
+  "model_ready": false,
+  "canonical_database_imported": false,
+  "files": [
+    {
+      "path": "bundles/2026-12-09/48432574303-c9c87351e64bff41/0000.b64",
+      "bytes": 524288,
+      "sha256": "00258f3d21d1a895030af135e5fbf8a28973d8215b44edcbe4463b90d71a3366"
+    },
+    {
+      "path": "bundles/2026-12-09/48432574303-c9c87351e64bff41/0001.b64",
+      "bytes": 524288,
+      "sha256": "a06f1861288c9715cc7d37c377faf40f17c73cf953fa097e6dbe47c042041ef6"
+    },
+    {
+      "path": "bundles/2026-12-09/48432574303-c9c87351e64bff41/0002.b64",
+      "bytes": 524288,
+      "sha256": "58b684cccef3b380f972a7ddb0bc6eed3f0efa003940edf9b61f5c80ca6c3254"
+    },
+    {
+      "path": "bundles/2026-12-09/48432574303-c9c87351e64bff41/0003.b64",
+      "bytes": 524288,
+      "sha256": "c2a4c5e98e0abe264fea38a22bbee0661e5468cfde49c1b6d7ecf011058c586b"
+    },
+    {
+      "path": "bundles/2026-12-09/48432574303-c9c87351e64bff41/0004.b64",
+      "bytes": 524288,
+      "sha256": "2193d0027063ea63ae8ba778d1374ab884c053685696d0732d48489ff8f8db9c"
+    },
+    {
+      "path": "bundles/2026-12-09/48432574303-c9c87351e64bff41/0005.b64",
+      "bytes": 524288,
+      "sha256": "b72d2cf88681e7dd3d34bb27264a5bdd5b675edb3d1d7f388b65c9d76d2f7332"
+    },
+    {
+      "path": "bundles/2026-12-09/48432574303-c9c87351e64bff41/0006.b64",
+      "bytes": 279838,
+      "sha256": "7c5ba69415ea4f60c9a656497a336a54c948f7567a13696f46a049186864f474"
+    }
+  ]
+}
