@@ -1,6 +1,6 @@
 {
   "kind": "auto_market_intel_collect",
-  "generated_at": "2026-12-10T09:09:20.138889+08:00",
+  "generated_at": "2026-12-11T00:31:46.953410+08:00",
   "symbols": 5580,
   "quotes_captured": 5580,
   "industries": 49,
@@ -19,7 +19,7 @@
     "limit_rows": 483278,
     "limit_today": 0,
     "industry_members": 55327,
-    "news_events": 18914,
+    "news_events": 18984,
     "official_status_verified": 0,
     "official_limit_verified": 0
   },
@@ -29,8 +29,8 @@
   "working_database": {
     "application_id": 1095977041,
     "integrity_check": "ok",
-    "bytes": 2115334144,
-    "sha256": "c9ed79ee4a5a7b777fb80c9cf04c9b4e3a4813c628e8ffff741b26537d362ab4"
+    "bytes": 2115383296,
+    "sha256": "aa026aa4e171bba86476169b19a4af714c89c880831ee0638752d2c3c9bae6f9"
   },
   "source_database": {
     "application_id": 1095977041,
