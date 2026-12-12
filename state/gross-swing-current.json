@@ -1,14 +1,14 @@
 {
   "schema_version": "gross-swing-research-store-v2",
-  "release_tag": "gross-swing-research-2026-10-28-40717905350-1",
+  "release_tag": "gross-swing-research-2026-10-28-48915529001-1",
   "base_trade_date": "2026-10-28",
   "target_trade_date": "2026-10-29",
   "snapshot_release": "prepared-2026-10-28-40715388740-1",
   "input_database_sha256": "55ad91f5bd6b7d2bd8fd3456b553f49b5422a934696015c8f8012fe1e4390b1d",
-  "github_run_id": "40717905350",
+  "github_run_id": "48915529001",
   "github_commit": "dfdbb9736bc53c33d8c9a906059f5e1d831a0f6c",
-  "github_run_url": "https://github.com/cluuacc-gif/ashare-research/actions/runs/40717905350",
-  "generated_at": "2026-10-28T23:42:28.212276+08:00",
+  "github_run_url": "https://github.com/cluuacc-gif/ashare-research/actions/runs/48915529001",
+  "generated_at": "2026-12-12T09:55:39.664498+08:00",
   "formal_trade_ready": false,
   "formal_prediction_allowed": false,
   "execution_win_rate_80_validated": false,
@@ -30,9 +30,9 @@
     },
     "costs_included": false,
     "base_trade_date": "2026-10-28",
-    "generated_at": "2026-10-28T23:42:23.763926+08:00",
+    "generated_at": "2026-12-12T09:55:34.791559+08:00",
     "target_trade_date": "2026-10-29",
-    "generated_before_target_open": true,
+    "generated_before_target_open": false,
     "input_database_sha256": "55ad91f5bd6b7d2bd8fd3456b553f49b5422a934696015c8f8012fe1e4390b1d",
     "research_ready": true,
     "formal_trade_ready": false,
@@ -40,7 +40,7 @@
     "actual_win_rate": null,
     "real_execution_win_rate": null,
     "execution_win_rate_80_validated": false,
-    "protocol_sha256": "9a844552a5ae6725d2300f9484b4eab9d673e6a1da9f3d3f512df44765b6547d",
+    "protocol_sha256": "6798e780c3fb245430f11254c1ee3218a3b281b90e0957bdaa40323b33011ddd",
     "strategy_definition_sha256": "8cde83eb9fde24b569b61426feec7459a1b9bfcbc4a7985e6ac74c1b5a1929bd",
     "protocol": {
       "schema": "gross-swing-research-v2",
@@ -237,7 +237,7 @@
         },
         "calibrator": "IsotonicRegression_out_of_bounds_clip"
       },
-      "frozen_at": "2026-10-28T23:42:23.763926+08:00",
+      "frozen_at": "2026-12-12T09:55:34.791559+08:00",
       "historical_development_cutoff": "2026-10-28"
     },
     "policy": {
@@ -2558,23 +2558,23 @@
   "files": {
     "summary.json": {
       "name": "summary.json",
-      "bytes": 71919,
-      "sha256": "c861166ccdb34a9f4d781f783bde341986838c634ced20436fbb18bb435efd19"
+      "bytes": 71920,
+      "sha256": "074f2b346dee1f424ae4d2d853a2464776e305a2742a3d60e35ff51557ca6c90"
     },
     "protocol.json": {
       "name": "protocol.json",
       "bytes": 5815,
-      "sha256": "9a844552a5ae6725d2300f9484b4eab9d673e6a1da9f3d3f512df44765b6547d"
+      "sha256": "6798e780c3fb245430f11254c1ee3218a3b281b90e0957bdaa40323b33011ddd"
     },
     "predictions.json": {
       "name": "predictions.json",
-      "bytes": 501961,
-      "sha256": "a480c1ddf7d2a8e411612e5730f06a8de987fe1d966e5315f5063d5cfc7ca147"
+      "bytes": 501962,
+      "sha256": "d3024e006afbfa2740c586c006371a0cd7aeaf3044ebd53c14d79e26ad4da08d"
     },
     "model.joblib": {
       "name": "model.joblib",
-      "bytes": 409798,
-      "sha256": "752c3f6f6fa37ff86abe0090df65b542906d5f91f1e1bd8b068e452bbeac19dd"
+      "bytes": 409800,
+      "sha256": "2d2270a3ec41d85b9b9cf5df5544b24be2d65ace52296f623cc8dbe78691d480"
     },
     "diagnostic_trades.csv.gz": {
       "name": "diagnostic_trades.csv.gz",
@@ -2589,7 +2589,7 @@
     "report.html": {
       "name": "report.html",
       "bytes": 51820,
-      "sha256": "5c0d7300a83a44276a48a8f2da166878f9a1edb581f0b3da39b812db54c364a2"
+      "sha256": "8e7dc453564d793de72eee14b9f1a007ab85435d4152da681919b3db9f5381c9"
     },
     "source_manifest.json": {
       "name": "source_manifest.json",
@@ -2597,11 +2597,11 @@
       "sha256": "d170d572dfc0cc37d78142dab5164b93176d990912bdad7bade8cb1865c39c16"
     }
   },
-  "parent_pointer_blob_sha": "b4a7e81efc37c864957504e2779319f08b2c55f5",
+  "parent_pointer_blob_sha": "86e01478691fe7ea992d7d0d33e95d77c071e786",
   "data_pointer_blob_sha": "c2a8d2960930bac87dcd45af49dea96cb83db5fd",
   "strategy_definition_sha256": "8cde83eb9fde24b569b61426feec7459a1b9bfcbc4a7985e6ac74c1b5a1929bd",
   "forward_evidence_scope": "frozen_research_predictions_only_not_broker_execution",
-  "protocol_sha256": "9a844552a5ae6725d2300f9484b4eab9d673e6a1da9f3d3f512df44765b6547d",
-  "assets_readback_verified_at": "2026-10-28T23:42:31.749928+08:00",
-  "forward_eligible": true
+  "protocol_sha256": "6798e780c3fb245430f11254c1ee3218a3b281b90e0957bdaa40323b33011ddd",
+  "assets_readback_verified_at": "2026-12-12T09:55:43.991058+08:00",
+  "forward_eligible": false
 }
