@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "kind": "verified_public_quote_transport",
+  "base_trade_date": "2026-12-29",
+  "github_run_id": "52566733888",
+  "github_commit": "dfdbb9736bc53c33d8c9a906059f5e1d831a0f6c",
+  "archive_sha256": "dbe25e0ca998e634bc133dab2dad7f48d434da67572e257586a0a44d965583e1",
+  "archive_bytes": 3418607,
+  "collector_sha256": "afc2d1cac512031fc3a2e5ba5739848b9da612e717d92b6d2cc8c67d8bc3d85f",
+  "original_finished_at": "2026-12-30T00:47:05.663711+08:00",
+  "published_at": "2026-12-29T16:48:12.700827+00:00",
+  "raw_replay_verified": true,
+  "securities": 5585,
+  "quotes": 5576,
+  "quote_exchange_counts": {
+    "SH": 2313,
+    "SZ": 2903,
+    "BJ": 360
+  },
+  "data_status": "DATA NOT READY",
+  "model_ready": false,
+  "canonical_database_imported": false,
+  "files": [
+    {
+      "path": "bundles/2026-12-29/52566733888-dbe25e0ca998e634/0000.b64",
+      "bytes": 524288,
+      "sha256": "e39829ab17e406f3a86ba604a7f708d7d0c8369557e4caea79bbee6154ab5cae"
+    },
+    {
+      "path": "bundles/2026-12-29/52566733888-dbe25e0ca998e634/0001.b64",
+      "bytes": 524288,
+      "sha256": "a68c00ed78e2d5e38a2f843e8772870b324bad997fc2a0227806736ee52a0127"
+    },
+    {
+      "path": "bundles/2026-12-29/52566733888-dbe25e0ca998e634/0002.b64",
+      "bytes": 524288,
+      "sha256": "a023a7ffb472257e147609701e02a09bc22206570670611bbbd6f85915d1854f"
+    },
+    {
+      "path": "bundles/2026-12-29/52566733888-dbe25e0ca998e634/0003.b64",
+      "bytes": 524288,
+      "sha256": "0db82966cfad4df8bca01a2d7808ebe2e0e986bbac51b0eef67a0dfaa9f491e4"
+    },
+    {
+      "path": "bundles/2026-12-29/52566733888-dbe25e0ca998e634/0004.b64",
+      "bytes": 524288,
+      "sha256": "7ab91437f87a6b245fc2207c8277bbae5b4625bb2ca77ec8f5103cf607376e5b"
+    },
+    {
+      "path": "bundles/2026-12-29/52566733888-dbe25e0ca998e634/0005.b64",
+      "bytes": 524288,
+      "sha256": "b2b27226480264e6c3eb52f864ee539c15c64e087e36a12fabcc720a66940ffa"
+    },
+    {
+      "path": "bundles/2026-12-29/52566733888-dbe25e0ca998e634/0006.b64",
+      "bytes": 272879,
+      "sha256": "8285474d013b3be190a384d4e5dbb373109ecc565a11651e2cd64aafb7f90c64"
+    }
+  ]
+}
