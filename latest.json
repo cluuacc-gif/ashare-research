@@ -1,24 +1,24 @@
 {
   "schema_version": "1.0",
   "kind": "verified_public_quote_transport",
-  "base_trade_date": "2026-12-29",
-  "github_run_id": "52566733888",
+  "base_trade_date": "2026-12-30",
+  "github_run_id": "52791522039",
   "github_commit": "dfdbb9736bc53c33d8c9a906059f5e1d831a0f6c",
-  "archive_sha256": "dbe25e0ca998e634bc133dab2dad7f48d434da67572e257586a0a44d965583e1",
-  "archive_bytes": 3418607,
+  "archive_sha256": "1cb833d16a6a0ae74c9c62c5de21fc73e73ab03337dfd1a36437d329fa8d062e",
+  "archive_bytes": 3430880,
   "collector_sha256": "afc2d1cac512031fc3a2e5ba5739848b9da612e717d92b6d2cc8c67d8bc3d85f",
-  "original_finished_at": "2026-12-30T00:47:05.663711+08:00",
-  "published_at": "2026-12-29T16:48:12.700827+00:00",
+  "original_finished_at": "2026-12-31T00:29:47.206033+08:00",
+  "published_at": "2026-12-30T16:30:59.249444+00:00",
   "raw_replay_verified": true,
   "securities": 5585,
-  "quotes": 5576,
+  "quotes": 5577,
   "quote_exchange_counts": {
-    "SH": 2313,
-    "SZ": 2903,
+    "SH": 2316,
+    "SZ": 2901,
     "BJ": 360
   },
   "data_status": "DATA NOT READY",
   "model_ready": false,
   "canonical_database_imported": false,
-  "index_path": "bundles/2026-12-29/52566733888-dbe25e0ca998e634/index.json"
+  "index_path": "bundles/2026-12-30/52791522039-1cb833d16a6a0ae7/index.json"
 }
